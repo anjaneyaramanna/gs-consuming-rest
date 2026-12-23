@@ -1,0 +1,3 @@
+readiness:
+  github:
+    base-url: https://api.github.com
